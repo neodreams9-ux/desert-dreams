@@ -56,6 +56,16 @@ footer{padding:25px;text-align:center;background:#30231b;color:#cdbca8;font: .7r
 .journey-summary{font:600 clamp(.9rem,2vw,1.05rem) Arial,sans-serif;line-height:1.5;color:#f0d4ae;margin:0 0 18px;max-width:580px}
 #ps-availability{white-space:normal;line-height:1.5;max-width:100%;box-sizing:border-box;background:#702b40;color:#fff;border-radius:30px;text-align:center}
 [data-t="routeStory"] > p + p{margin-top:1em!important}
+/* Preserve complete photographs on wider screens. */
+@media(min-width:701px){
+ .photo-grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);grid-template-rows:auto auto;align-items:start}
+ .photo-grid .large{align-self:center}
+ .photo-grid figure img{height:auto;flex:none;object-fit:contain}
+ .photo-grid figcaption{flex-basis:auto;min-height:64px}
+ .rock-landscape img,.story img{height:auto;max-height:none;object-fit:contain}
+ .camp{align-items:center}
+ .camp img{height:auto;min-height:0;object-fit:contain}
+}
 </style>
 </head>
 <body>
